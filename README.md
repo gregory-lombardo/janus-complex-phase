@@ -1,5 +1,7 @@
 # Janus Complex Phase
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25497065.svg)](https://doi.org/10.5281/zenodo.25497065)
+
 **Author: Gregory Lombardo**
 
 Working hypothesis and quantitative test of a complex-phase extension of the Janus model: a galaxy as a depletion lacuna in a negative-mass bath, with a phase boundary at theta = pi/2 where retarded and advanced weights are equal.
