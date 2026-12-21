@@ -1,0 +1,27 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "A Complex-Phase Extension of the Janus Model: Negative-Mass Depletion, Retrocausal Mixing, and a SPARC Test of the Transition-Density Scaling",
+  "creators": [
+    {
+      "name": "Lombardo, Gregory",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "description": "Working hypothesis and quantitative test of a complex-phase extension of the Janus model. A galaxy is modelled as a depletion lacuna in a negative-mass bath, with phase theta=0 in the positive sector, theta=pi in the negative sector, and an imaginary boundary at theta=pi/2 where retarded and advanced weights are equal. The effective density is mathematically identical to a pseudo-isothermal cored halo. The model is tested on 40 quality-1 SPARC galaxies against NFW and Burkert components under six analysis variants. Burkert is best in 22 of 40 galaxies, phase in 13, NFW in 5. For 34 resolved galaxies the transition-density dispersion is 0.536 dex, rejecting the universal-density version in its raw form. A post hoc compression scaling rho_c proportional to SBeff^(1/3) is proposed for preregistered validation on an independent sample. Includes manuscript, extracted data, result tables, figures, and Python code.",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "0.3.0",
+  "language": "eng",
+  "keywords": [
+    "Janus model",
+    "negative mass",
+    "galaxy rotation curves",
+    "SPARC",
+    "cored halo",
+    "Burkert profile",
+    "retrocausality",
+    "scaling relations"
+  ],
+  "notes": "Unvalidated working hypothesis. Extracted SPARC values should be verified against the original SPARC tables before journal submission. SPARC data: Lelli, McGaugh, and Schombert (2016)."
+}
