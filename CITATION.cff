@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "A Preregistered Independent Test of the Janus Complex-Phase Compression Scaling: Negative Result on 46 Unused Quality-1 SPARC Galaxies"
-version: 0.4.0
-date-released: 2026-12-21
-doi: 10.5281/zenodo.25497065
+version: 0.4.1
+date-released: 2026-12-24
+doi: 10.5281/zenodo.25588107
 authors:
   - family-names: Lombardo
     given-names: Gregory
