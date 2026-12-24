@@ -1,18 +1,17 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "A Preregistered Independent Test of the Janus Complex-Phase Compression Scaling: Negative Result on 46 Unused Quality-1 SPARC Galaxies"
-version: 0.4.1
+title: "The Janus Complex Phase as a Texture: Exact Planar Solution, Spherical Extension, and Empirical Status"
+version: 0.5.0
 date-released: 2026-12-24
-doi: 10.5281/zenodo.25588107
+doi: 10.5281/zenodo.25588444
 authors:
   - family-names: Lombardo
     given-names: Gregory
 license: CC-BY-4.0
 keywords:
   - Janus model
-  - negative mass
-  - galaxy rotation curves
+  - complex phase
+  - nonlinear sigma model
+  - topological texture
   - SPARC
-  - preregistration
-  - negative result
-  - scaling relations
+  - weak lensing
