@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "A Complex-Phase Extension of the Janus Model: Negative-Mass Depletion, Retrocausal Mixing, and a SPARC Test of the Transition-Density Scaling"
-version: 0.3.0
+title: "A Preregistered Independent Test of the Janus Complex-Phase Compression Scaling: Negative Result on 46 Unused Quality-1 SPARC Galaxies"
+version: 0.4.0
 date-released: 2026-12-21
 doi: 10.5281/zenodo.25497065
 authors:
@@ -13,6 +13,6 @@ keywords:
   - negative mass
   - galaxy rotation curves
   - SPARC
-  - cored halo
-  - Burkert profile
-  - retrocausality
+  - preregistration
+  - negative result
+  - scaling relations
